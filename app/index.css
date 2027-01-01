@@ -1,0 +1,34 @@
+@import "tailwindcss";
+@source "../shared";
+@source "../note-studio/src";
+@source "../eye-renderer/src";
+
+@theme {
+  --color-ink: #0a0c11;
+  --color-panel: #12151e;
+  --color-raised: #1b202c;
+  --color-line: #2a3142;
+  --color-mute: #939bb0;
+  --color-accent: #8aa6ff;
+  --color-lane-left: #ff4d63;
+  --color-lane-right: #32d585;
+}
+
+@layer base {
+  html, body, #root { min-height: 100%; }
+  body { background: var(--color-ink); color: #e8ebf3; font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; -webkit-font-smoothing: antialiased; }
+  input[type="range"] { accent-color: var(--color-accent); }
+  :focus-visible { outline: 2px solid var(--color-accent); outline-offset: 1px; }
+}
+
+@layer components {
+  .btn { @apply inline-flex h-9 cursor-pointer items-center justify-center gap-1.5 whitespace-nowrap rounded-lg border border-line bg-raised px-3 text-sm font-medium transition select-none hover:border-slate-500 hover:bg-[#262d3d] disabled:pointer-events-none disabled:opacity-35; }
+  .btn-primary { @apply border-transparent bg-accent text-ink hover:border-transparent hover:bg-[#a9beff]; }
+  .btn-danger { @apply text-rose-300 hover:border-rose-500/60; }
+  .btn-on { @apply border-accent bg-accent/15 text-accent; }
+  .btn-icon { @apply w-9 px-0; }
+  .field { @apply h-9 w-full min-w-0 rounded-lg border border-line bg-ink px-2.5 text-sm outline-none transition focus:border-accent; }
+  .label { @apply mb-1 block text-xs font-medium text-mute; }
+  .panel { @apply rounded-xl border border-line bg-panel; }
+  .panel-title { @apply mb-3 text-xs font-semibold tracking-wide text-mute uppercase; }
+}

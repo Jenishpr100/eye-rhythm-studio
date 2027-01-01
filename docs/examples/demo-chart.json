@@ -1,0 +1,338 @@
+{
+  "version": "1.0",
+  "projectName": "Demo – Candy Lane",
+  "bpm": 120,
+  "timeSignature": {
+    "numerator": 4,
+    "denominator": 4
+  },
+  "offset": 0,
+  "audio": {
+    "filename": "demo-song.wav",
+    "duration": 22
+  },
+  "notes": [
+    {
+      "id": "note-001",
+      "time": 2,
+      "lane": "left",
+      "duration": 0,
+      "type": "candy-cane"
+    },
+    {
+      "id": "note-002",
+      "time": 2.5,
+      "lane": "right",
+      "duration": 0,
+      "type": "candy-cane"
+    },
+    {
+      "id": "note-003",
+      "time": 3,
+      "lane": "left",
+      "duration": 0,
+      "type": "candy-cane"
+    },
+    {
+      "id": "note-004",
+      "time": 3.5,
+      "lane": "right",
+      "duration": 0,
+      "type": "candy-cane"
+    },
+    {
+      "id": "note-005",
+      "time": 4,
+      "lane": "left",
+      "duration": 0,
+      "type": "candy-cane"
+    },
+    {
+      "id": "note-006",
+      "time": 4.25,
+      "lane": "left",
+      "duration": 0,
+      "type": "candy-cane"
+    },
+    {
+      "id": "note-007",
+      "time": 4.75,
+      "lane": "right",
+      "duration": 0,
+      "type": "candy-cane"
+    },
+    {
+      "id": "note-008",
+      "time": 5,
+      "lane": "right",
+      "duration": 0,
+      "type": "candy-cane"
+    },
+    {
+      "id": "note-009",
+      "time": 5.5,
+      "lane": "left",
+      "duration": 0,
+      "type": "candy-cane"
+    },
+    {
+      "id": "note-010",
+      "time": 5.5,
+      "lane": "right",
+      "duration": 0,
+      "type": "candy-cane"
+    },
+    {
+      "id": "note-011",
+      "time": 6,
+      "lane": "left",
+      "duration": 0.75,
+      "type": "candy-cane"
+    },
+    {
+      "id": "note-012",
+      "time": 7,
+      "lane": "right",
+      "duration": 0.75,
+      "type": "candy-cane"
+    },
+    {
+      "id": "note-013",
+      "time": 8,
+      "lane": "left",
+      "duration": 0,
+      "type": "candy-cane"
+    },
+    {
+      "id": "note-014",
+      "time": 8.25,
+      "lane": "right",
+      "duration": 0,
+      "type": "candy-cane"
+    },
+    {
+      "id": "note-015",
+      "time": 8.5,
+      "lane": "left",
+      "duration": 0,
+      "type": "candy-cane"
+    },
+    {
+      "id": "note-016",
+      "time": 8.75,
+      "lane": "right",
+      "duration": 0,
+      "type": "candy-cane"
+    },
+    {
+      "id": "note-017",
+      "time": 9,
+      "lane": "left",
+      "duration": 0,
+      "type": "candy-cane"
+    },
+    {
+      "id": "note-018",
+      "time": 9.25,
+      "lane": "right",
+      "duration": 0,
+      "type": "candy-cane"
+    },
+    {
+      "id": "note-019",
+      "time": 9.5,
+      "lane": "left",
+      "duration": 0,
+      "type": "candy-cane"
+    },
+    {
+      "id": "note-020",
+      "time": 9.5,
+      "lane": "right",
+      "duration": 0,
+      "type": "candy-cane"
+    },
+    {
+      "id": "note-021",
+      "time": 10,
+      "lane": "left",
+      "duration": 0,
+      "type": "candy-cane"
+    },
+    {
+      "id": "note-022",
+      "time": 10.5,
+      "lane": "right",
+      "duration": 0,
+      "type": "candy-cane"
+    },
+    {
+      "id": "note-023",
+      "time": 11,
+      "lane": "left",
+      "duration": 0,
+      "type": "candy-cane"
+    },
+    {
+      "id": "note-024",
+      "time": 11.5,
+      "lane": "right",
+      "duration": 0,
+      "type": "candy-cane"
+    },
+    {
+      "id": "note-025",
+      "time": 12,
+      "lane": "left",
+      "duration": 0,
+      "type": "candy-cane"
+    },
+    {
+      "id": "note-026",
+      "time": 12.25,
+      "lane": "left",
+      "duration": 0,
+      "type": "candy-cane"
+    },
+    {
+      "id": "note-027",
+      "time": 12.75,
+      "lane": "right",
+      "duration": 0,
+      "type": "candy-cane"
+    },
+    {
+      "id": "note-028",
+      "time": 13,
+      "lane": "right",
+      "duration": 0,
+      "type": "candy-cane"
+    },
+    {
+      "id": "note-029",
+      "time": 13.5,
+      "lane": "left",
+      "duration": 0,
+      "type": "candy-cane"
+    },
+    {
+      "id": "note-030",
+      "time": 13.5,
+      "lane": "right",
+      "duration": 0,
+      "type": "candy-cane"
+    },
+    {
+      "id": "note-031",
+      "time": 14,
+      "lane": "left",
+      "duration": 0.75,
+      "type": "candy-cane"
+    },
+    {
+      "id": "note-032",
+      "time": 15,
+      "lane": "right",
+      "duration": 0.75,
+      "type": "candy-cane"
+    },
+    {
+      "id": "note-033",
+      "time": 16,
+      "lane": "left",
+      "duration": 0,
+      "type": "candy-cane"
+    },
+    {
+      "id": "note-034",
+      "time": 16.25,
+      "lane": "right",
+      "duration": 0,
+      "type": "candy-cane"
+    },
+    {
+      "id": "note-035",
+      "time": 16.5,
+      "lane": "left",
+      "duration": 0,
+      "type": "candy-cane"
+    },
+    {
+      "id": "note-036",
+      "time": 16.75,
+      "lane": "right",
+      "duration": 0,
+      "type": "candy-cane"
+    },
+    {
+      "id": "note-037",
+      "time": 17,
+      "lane": "left",
+      "duration": 0,
+      "type": "candy-cane"
+    },
+    {
+      "id": "note-038",
+      "time": 17.25,
+      "lane": "right",
+      "duration": 0,
+      "type": "candy-cane"
+    },
+    {
+      "id": "note-039",
+      "time": 17.5,
+      "lane": "left",
+      "duration": 0,
+      "type": "candy-cane"
+    },
+    {
+      "id": "note-040",
+      "time": 17.5,
+      "lane": "right",
+      "duration": 0,
+      "type": "candy-cane"
+    },
+    {
+      "id": "note-041",
+      "time": 18,
+      "lane": "left",
+      "duration": 0,
+      "type": "candy-cane"
+    },
+    {
+      "id": "note-042",
+      "time": 18.5,
+      "lane": "right",
+      "duration": 0,
+      "type": "candy-cane"
+    },
+    {
+      "id": "note-043",
+      "time": 19,
+      "lane": "left",
+      "duration": 0,
+      "type": "candy-cane"
+    },
+    {
+      "id": "note-044",
+      "time": 19.5,
+      "lane": "right",
+      "duration": 0,
+      "type": "candy-cane"
+    },
+    {
+      "id": "note-045",
+      "time": 20,
+      "lane": "left",
+      "duration": 1,
+      "type": "candy-cane"
+    },
+    {
+      "id": "note-046",
+      "time": 20,
+      "lane": "right",
+      "duration": 1,
+      "type": "candy-cane"
+    }
+  ]
+}
