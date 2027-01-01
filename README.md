@@ -1,4 +1,4 @@
-# Eye Rhythm Studio
+# Eye Rhythm Studio!
 
 One web app for rhythm-game-style eye animation videos, with two views:
 
